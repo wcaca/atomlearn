@@ -1,0 +1,5 @@
+node_modules/
+.home/
+examples/*/dist/
+examples/*/.atomlearn/
+dist/

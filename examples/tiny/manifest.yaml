@@ -1,0 +1,32 @@
+project:
+  name: 小练习
+  slug: tiny
+  author: wcaca
+  language: zh
+  description: 最小可运行示例：2 节课 · 文本 → 结构化 → 配图占位 → 朗读占位
+
+input:
+  source: local:./book.txt
+  format: txt
+
+atoms:
+  - content-extract@v1
+  - structure-builder@v1
+  - toc-action@v1
+  - figure-craft@v1
+  - tts-narrate@v1
+  - deploy@v1
+
+adapters:
+  extract: builtin
+  image: canvas
+  tts: builtin
+  deploy: none
+
+theme:
+  palette: book-paper
+  primary: "#c97b3a"
+  font: serif
+
+output:
+  build_dir: ./dist

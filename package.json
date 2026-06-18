@@ -1,0 +1,25 @@
+{
+  "name": "atomlearn",
+  "version": "0.1.0",
+  "description": "Atomized learning: turn any book into an immersive learning site (text + canvas figures + AI narration + permanent URL).",
+  "bin": {
+    "atomlearn": "./apps/cli/build.js"
+  },
+  "main": "./core/parser.js",
+  "scripts": {
+    "build": "node apps/cli/build.js",
+    "test": "node scripts/test.js",
+    "demo": "node apps/cli/build.js ./examples/tiny/manifest.yaml",
+    "validate": "node scripts/validate.js"
+  },
+  "keywords": [
+    "atom",
+    "learning",
+    "education",
+    "ai",
+    "tts",
+    "content"
+  ],
+  "author": "wcaca",
+  "license": "MIT"
+}
